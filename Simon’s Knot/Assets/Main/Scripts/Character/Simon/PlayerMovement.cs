@@ -15,7 +15,7 @@ namespace Simon.Gameplay.Player
 
         private void Update()
         {
-            _rigidbody2D.velocity = GoingDirection * _speed;
+            _rigidbody2D.linearVelocity = GoingDirection * _speed;
         }
     }
 }
