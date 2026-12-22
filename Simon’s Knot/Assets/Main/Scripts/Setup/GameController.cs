@@ -9,7 +9,6 @@ namespace Simon.Core
         public static GameController Instance;
 
         [SerializeField] private Transform _mainHero;
-        [SerializeField] private LevelController _levelController;
         [SerializeField] private ConfigHolder _configHolder;
         [SerializeField] private DialogueController _dialogueController;
         public DialogueController DialogueController => _dialogueController;
@@ -30,10 +29,7 @@ namespace Simon.Core
 
         public void LoadDay(int day)
         {
-            if (day == 1)
-            {
-                _levelController.CreatLevel(LevelEnum.FirstLevel, _mainHero);
-            }
+            Instantiate(_mainHero);
         }
     }
 
